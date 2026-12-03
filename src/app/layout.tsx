@@ -7,6 +7,10 @@ export const metadata: Metadata = {
     "Aman Ojha is a full-stack software engineer building reliable product systems, event-driven services, and thoughtful web experiences.",
   applicationName: "Aman Ojha Portfolio",
   creator: "Aman Ojha",
+  icons: {
+    icon: "/icon.svg",
+    shortcut: "/icon.svg",
+  },
   keywords: [
     "Aman Ojha",
     "full-stack software engineer",
