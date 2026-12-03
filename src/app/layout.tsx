@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://aman-portfolio-rho-ten.vercel.app"),
+  metadataBase: new URL("https://aman-ojha.vercel.app"),
   title: "Aman Ojha | Full-stack Software Engineer",
   description:
     "Aman Ojha is a full-stack software engineer building reliable product systems, event-driven services, and thoughtful web experiences.",
